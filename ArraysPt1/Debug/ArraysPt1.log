@@ -1,0 +1,5 @@
+﻿  ArraysPt1.cpp
+C:\Users\Jeff\source\repos\ArraysPt1\ArraysPt1\ArraysPt1.cpp(43,9): error C2146: syntax error: missing ';' before identifier 'srand'
+C:\Users\Jeff\source\repos\ArraysPt1\ArraysPt1\ArraysPt1.cpp(43,19): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\Jeff\source\repos\ArraysPt1\ArraysPt1\ArraysPt1.cpp(69,56): error C2146: syntax error: missing ';' before identifier 'UATprofessor'
+C:\Users\Jeff\source\repos\ArraysPt1\ArraysPt1\ArraysPt1.cpp(69,78): error C2676: binary '<<': 'std::string' does not define this operator or a conversion to a type acceptable to the predefined operator
